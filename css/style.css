@@ -1,0 +1,36 @@
+/*selector tipo etiqueta*/
+body{
+    background-color: rgb(128, 111, 204);
+}
+nav{
+    background-color: rgb(151, 121, 221);
+    color: aliceblue;
+    border: 10px rgb(102, 20, 179) dashed;
+}
+header{
+    background-color: aliceblue;
+    border: 5px rgb(51, 9, 100) solid;
+}
+h1{
+    text-align: center;
+}
+/*selector tipo clase en css se inicia con p*/
+.fondo{
+    background-color: aliceblue;
+    color: rgb(126, 93, 204);
+}
+table, tr, td{
+    border: 1px black solid;
+    border-collapse: collapse;
+}
+table{
+    width: 100%;
+}
+td{
+    width: 33.33%;
+}
+/*los td que estan dentro de la clase cuatro-columnas van a tener estas caracteristicas*/
+.cuatro-columnas td{
+    width: 25%;
+    border: 2px rgb(48, 7, 124) solid
+}

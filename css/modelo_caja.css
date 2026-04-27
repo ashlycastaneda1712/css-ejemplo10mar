@@ -1,0 +1,37 @@
+a{
+    border: 2px black solid;
+    margin: 25px;
+    padding: 10px;
+}
+nav{
+    border: 3px red solid;
+    margin: 20px;
+    padding: 30px;
+}
+h1{
+    border-top: 2px solid blue;
+    border-bottom: 5px solid red;
+    border-right: 10px solid pink;
+    border-left: 15px solid black;
+    margin-left: 20px;
+    margin-right: 60px;
+    margin-top: 100px;
+    margin-bottom: 80px;
+    padding-top: 15px;
+    padding-left: 50px;
+    padding-bottom: 200px;
+    padding-right: 250px;
+}
+header{
+    border: 5px aqua solid;
+}
+body{
+    border: 1px solid black;
+}
+.parrafo2{
+    border-width: 10px 40px 60px 5px;
+    border-color: green red purple pink;
+    border-style: dashed solid double dotted;
+    padding: 15px 50px 75px 100px;
+    margin: 20px 40px 60px 100px;
+}
